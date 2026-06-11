@@ -45,8 +45,8 @@ Questions:
 
 Write:
 
-Problem Domain:  
-Task:
+**Problem Domain:**  
+**Task:**
 
 ---
 
@@ -54,10 +54,10 @@ Task:
 
 Extract:
 
-Problem:  
-Method:  
-Claimed Advantage:  
-Main Result:
+**Problem:**  
+**Method:**  
+**Claimed Advantage:**  
+**Main Result:**
 
 ---
 
@@ -91,9 +91,9 @@ Questions:
 
 Write:
 
-Classical Baselines:  
-Metrics:  
-Main Results:
+**Classical Baselines:**  
+**Metrics:**  
+**Main Results:**
 
 ---
 
@@ -101,9 +101,9 @@ Main Results:
 
 Extract:
 
-Strengths:  
-Limitations:  
-Future Work:
+**Strengths:**  
+**Limitations:**  
+**Future Work:**
 
 ---
 
@@ -111,10 +111,10 @@ Future Work:
 
 Identify:
 
-Problem:  
-Existing Solutions:  
-Gap:  
-Contribution:
+**Problem:**  
+**Existing Solutions:**  
+**Gap:**  
+**Contribution:**
 
 ---
 

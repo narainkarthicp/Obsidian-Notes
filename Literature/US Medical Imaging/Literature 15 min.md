@@ -98,25 +98,80 @@ Identify:
 
 ---
 
-# End of First Pass
+# 2: Hybrid quantum-classical convolutional neural networks
 
-I should now be able to answer:
+## Step 1: Read Title
 
-1. What problem is solved?
-    
-2. What is the classical baseline?
-    
-3. What is the quantum component?
-    
-4. What quantum advantage is claimed?
-    
-5. What are the results?
-    
-6. What are the limitations?
-    
-
-If I cannot answer these, do not continue.
-
-Fix these first.
+**Problem Domain:** Image  
+**Task:** Injecting Quantum process in the Classical CNN pipeline 
 
 ---
+
+## Step 2: Read Abstract
+
+Extract:
+
+**Problem:**  
+**Method:** Addressing feature mapping using Hybrid QCNN
+**Claimed Advantage:** It's tutorial paper how to fit Quantum computation in the classical pipeline in Classical Convolution Neural Network. 
+**Main Result:**
+
+---
+
+## Step 3: Read Figures
+
+Questions:
+
+- What is the pipeline?
+    
+- What is the input?
+    
+- What is the output?
+    
+- Which block is quantum?
+    
+
+Draw architecture in your notebook.
+
+---
+
+## Step 4: Read Results Tables
+
+Questions:
+
+- What baselines are compared?
+    
+- What metrics are used?
+    
+- Is the quantum method actually better?
+    
+
+Write:
+
+**Classical Baselines:**  
+**Metrics:**  
+**Main Results:**
+
+---
+
+## Step 5: Read Conclusion
+
+Extract:
+
+**Strengths:**  
+**Limitations:**  
+**Future Work:**
+
+---
+
+## Step 6: Read Introduction
+
+Identify:
+
+**Problem:**  
+**Existing Solutions:**  
+**Gap:**  
+**Contribution:**
+
+---
+

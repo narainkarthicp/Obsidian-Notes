@@ -312,3 +312,47 @@ Can I explain:
 □ My opinion
 
 If all boxes are checked, I am ready for discussion.
+
+
+--- 
+# 15 min reading Plan 
+
+```
+# Paper Name
+
+## Basic Info
+
+Domain:
+Task:
+
+## What is this paper?
+
+Problem:
+Method:
+Key Idea:
+
+## Evidence
+
+Dataset:
+Baselines:
+Results:
+
+## Research Value
+
+Strengths:
+Limitations:
+Relevance to My Work:
+
+## Decision
+
+[ ] Ignore
+[ ] Reference Only
+[ ] Core Reading
+[ ] Implement
+
+## Implementation Difficulty:
+
+Easy [ ]/ Medium [ ]/ Hard[ ]
+
+Reason:
+```

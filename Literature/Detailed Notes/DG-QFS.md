@@ -16,7 +16,7 @@ My view:
 
 # Understanding Methodology 
 
-![[Pasted image 20260612142448.png]]
+![[Assert/Pasted image 20260612142448.png]]
 
 Raw image resized into (224x224x3) –> Mobile Net (784, 28x28x1) 
 

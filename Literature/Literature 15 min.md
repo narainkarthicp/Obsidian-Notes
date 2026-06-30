@@ -175,3 +175,33 @@ Identify:
 
 ---
 
+# 3 : Quantum Machine Learning 
+
+### Abstract : 
+- Quantum Computer good at figuring patterns in data, where us classical system not efficient, so we can say Quantum Computer may outperform Classical computer in Machine Learning task 
+
+### Introduction : 
+- Quantum Compute figure Pattern quite efficient compared to classical computer, when classical computer struggles even Quantum computer may do easily. 
+- still we don't have Hardware to implement in real-time, we use Query complexity and gate complexity. in simple we say using the theory due limited resource. 
+- QML have math that quantum computing could do efficiently linear algebra, differentiation.. like what I mean is Quantum algorithm will be fitted in the QML pipeline. this what paper state as **Quantum Machine Learning Software**. 
+
+### Future work 
+- Input data, turning classical data to quantum information sometime take cost comparative to performing the algorithm part. 
+- not sure about number of gate required to perform QML. 
+- to say QML have advantage we need to show benchmark again the Current state of art or heuristic methods.  
+
+**Conclusion :** this paper speaks about the Quantum algorithm (Quantum Software) which can be used QML. 
+
+Technical Term : 
+1. 
+
+--- 
+
+# 4 : Challenges and opportunities in Quantum Machine Learning 
+
+- QML have acceleration on analysis on classical data especially on  **Quantum Data**. 
+
+- classical algorithms that are simply "**quantum-inspired**" are indeed classified as a branch of QML. 
+- Even there is not full figured list of application on QML, but I'm interested in specific process **Data Analysis**. 
+- Data is Quantum Mechanical then it would be easy to process in QML. *This said to be **Quantum Data** 
+- Designing an Nonlinear algorithm in QML it's not straight forward. 
